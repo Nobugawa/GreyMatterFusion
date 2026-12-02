@@ -1,0 +1,63 @@
+# Grey Matter Fusion is a static site. Publish the repository root.
+# There is no build command. This matches the current production deploy.
+
+[build]
+  publish = "."
+
+# Preserved company hub.
+# Netlify applies a branch context only from the netlify.toml in the commit
+# it is building. The archive branch archive/company-hub-2026-12-02 is an
+# unchanged snapshot and does not contain this file, so that deploy keeps
+# using the site's static publish settings (repository root, no build).
+# If this file is ever copied onto that branch, the block below keeps the
+# hub a static publish as well.
+[context."archive/company-hub-2026-12-02"]
+  publish = "."
+
+[context.production]
+  publish = "."
+
+[context.deploy-preview]
+  publish = "."
+
+[context.branch-deploy]
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+[[headers]]
+  for = "/"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+[[headers]]
+  for = "/assets/gmf-logo.png"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/assets/favicon.ico"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/assets/patent/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Swap slots are meant to be replaced. Do not cache them as immutable.
+[[headers]]
+  for = "/assets/slots/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"

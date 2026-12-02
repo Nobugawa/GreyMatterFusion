@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder for a CAD view</title>
+  <desc id="desc">Replace assets/slots/cad.svg with a CAD image of the Helios Edge Sun Visor.</desc>
+  <rect width="1200" height="900" fill="#f6f3ec"/>
+  <rect x="36" y="36" width="1128" height="828" fill="none" stroke="#1b2430" stroke-width="3" stroke-dasharray="14 12"/>
+  <text x="600" y="390" text-anchor="middle" fill="#1b2430" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700" letter-spacing="0.22em">PLACEHOLDER</text>
+  <text x="600" y="454" text-anchor="middle" fill="#1b2430" font-family="ui-sans-serif, system-ui, sans-serif" font-size="48" font-weight="600">CAD</text>
+  <text x="600" y="516" text-anchor="middle" fill="#3c4a5c" font-family="ui-monospace, monospace" font-size="22">assets/slots/cad.svg</text>
+</svg>
