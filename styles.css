@@ -160,15 +160,6 @@ h1 {
   line-height: 1.55;
 }
 
-.hero-note {
-  max-width: 38rem;
-  margin: 16px 0 0;
-  color: var(--ink);
-  font-size: 1.02rem;
-  font-weight: 600;
-  line-height: 1.5;
-}
-
 .section {
   padding: clamp(40px, 6vw, 72px) 0;
   border-top: 1px solid var(--line);
@@ -473,7 +464,6 @@ footer a {
   }
 
   .lede,
-  .hero-note,
   .prose p,
   figcaption,
   .work-list li,
